@@ -6,8 +6,11 @@
 
 **MatchUp** is a web application designed for booking sports facilities and organizing tournaments at the Université du Québec à Chicoutimi (UQAC). It centralizes booking workflows previously handled by phone or in person, providing a modern, 24/7 accessible interface for students, staff, and external visitors.
 
-<img width="906" height="645" alt="Capture d&#39;écran 2026-11-27 103728" src="https://github.com/user-attachments/assets/32fd7629-a51d-4181-86b9-9f0837f2d38f" />
-<img width="920" height="642" alt="Capture d&#39;écran 2026-11-27 103755" src="https://github.com/user-attachments/assets/f77e3208-8275-4858-a1f6-0fd621f1c8c1" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/32fd7629-a51d-4181-86b9-9f0837f2d38f" alt="Screenshot 1" width="420" height="296" />
+  &nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/f77e3208-8275-4858-a1f6-0fd621f1c8c1" alt="Screenshot 2" width="420" height="296" />
+</p>
 
 
 ## Key Features
